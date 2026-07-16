@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.local
+
+# Lead data — never commit customer PII
+floor-plan-feature/backend/leads.json
